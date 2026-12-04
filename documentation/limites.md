@@ -28,6 +28,6 @@
 - **Géométries et représentation.** Les géométries 3D ne sont vérifiées que sur des exemples synthétiques ; quelques notions graphiques n'ont pas d'équivalent SLD (texte barré, symboles de fin de ligne, certaines hachures). Chaque cas non pris en charge est signalé à la conversion, jamais ignoré en silence.
 - **Systèmes de coordonnées.** Un domaine sans annotation `!!@CRS` donne une géométrie omise ; un document mêlant LV03 et LV95 n'a pas été essayé.
 - **Moteurs de rendu.** MapServer lit le SLD avec ses propres défauts : le rendu peut différer de celui d'autres logiciels (QGIS Server, ArcGIS Server).
-- **Style de la Confédération.** Les plages d'échelle des plans sectoriels (mesures planifiées visibles à partir du 1:500 000) sont celles du modèle de présentation commun ; certains SLD fournis par les producteurs les contredisent et ne sont pas repris.
+- **Style de la Confédération.** Les plages d'échelle des plans sectoriels (mesures planifiées visibles à partir du 1:500 000) sont celles du modèle de présentation commun. Les règles graphiques les écrivent avec le paramètre d'exécution de l'échelle (`WHERE PARAMETER ScaleDenominator < 500000`), sans extension du modèle de symbologie ; certains SLD fournis par les producteurs les contredisent et ne sont pas repris.
 
 Les limites complètes du projet figurent dans la documentation d'ili2ogc.

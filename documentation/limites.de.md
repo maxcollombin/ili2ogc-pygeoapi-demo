@@ -28,6 +28,6 @@
 - **Geometrien und Darstellung.** 3D-Geometrien sind nur an synthetischen Beispielen geprüft; einige grafische Konzepte haben kein SLD-Äquivalent (durchgestrichener Text, Linienendsymbole, gewisse Schraffuren). Jeder nicht unterstützte Fall wird bei der Umwandlung gemeldet, nie stillschweigend ignoriert.
 - **Koordinatensysteme.** Eine Domäne ohne Annotation `!!@CRS` ergibt eine weggelassene Geometrie; ein Dokument, das LV03 und LV95 mischt, wurde nicht ausprobiert.
 - **Rendering-Engines.** MapServer liest das SLD mit seinen eigenen Standardwerten: Die Darstellung kann von der anderer Software (QGIS Server, ArcGIS Server) abweichen.
-- **Stil des Bundes.** Die Massstabsbereiche der Sachpläne (geplante Massnahmen sichtbar ab 1:500 000) sind jene des gemeinsamen Darstellungsmodells; gewisse von den Produzenten gelieferte SLD widersprechen ihnen und werden nicht übernommen.
+- **Stil des Bundes.** Die Massstabsbereiche der Sachpläne (geplante Massnahmen sichtbar ab 1:500 000) sind jene des gemeinsamen Darstellungsmodells. Die grafischen Regeln schreiben sie mit dem Laufzeitparameter des Massstabs (`WHERE PARAMETER ScaleDenominator < 500000`), ohne Erweiterung des Symbologiemodells; gewisse von den Produzenten gelieferte SLD widersprechen ihnen und werden nicht übernommen.
 
 Die vollständigen Grenzen des Projekts stehen in der Dokumentation von ili2ogc.
