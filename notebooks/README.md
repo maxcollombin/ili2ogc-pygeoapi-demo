@@ -4,7 +4,7 @@ Exercices guidés, en français, sur la chaîne du dépôt : un modèle dérivé
 
 | Notebook | Contenu |
 |---|---|
-| `00_installation.ipynb` | installer `ili2ogc` 0.10.0 (`%pip install`), vérifier l'environnement, où vont les fichiers |
+| `00_installation.ipynb` | installer `ili2ogc` 0.11.0 (`%pip install`), vérifier l'environnement, où vont les fichiers |
 | `01_vue.ipynb` | écrire une VIEW `PROJECTION OF`, puis `JOIN OF ... WHERE` (cellules `%%writefile`) ; `build`, `convert-sql`, lecture du `CREATE VIEW` (modèle Planungszonen) |
 | `02_representation.ipynb` | écrire une règle graphique `GRAPHIC` et ses signatures XTF ; `convert-sld`, lecture du SLD |
 | `03_ili2ogc.ipynb` | la chaîne `fetch-models`, `validate-xtf`, `convert-jsonschema`, `convert-jsonfg`, `convert-sql`, `import-xtf` sur un transfert du dépôt |

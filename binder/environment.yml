@@ -7,7 +7,7 @@ dependencies:
   - python=3.12
   - pip
   - pip:
-      - ili2ogc==0.10.0
+      - ili2ogc==0.11.0
       - pygeoapi>=0.24
       - folium
       - requests
