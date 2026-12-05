@@ -9,154 +9,151 @@
      #e2001a dasharray 6/6 for Planungsgebiet (mt3). Stroke width 4 in
      both, no fill (border-only). -->
 
-<ili:transfer xmlns:ili="http://www.interlis.ch/xtf/2.4/INTERLIS"
-  xmlns="http://www.interlis.ch/xtf/2.4/StandardSymbology"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <ili:headersection>
-    <ili:models>
-      <ili:model>Uebertragungsleitungen_Symbology</ili:model>
-    </ili:models>
-    <ili:sender>ili2ogc-pygeoapi-demo</ili:sender>
-    <ili:comment>PlanningMeasure surface, line and point signs of Sachplan Übertragungsleitungen, sourced from the real SLDs</ili:comment>
-  </ili:headersection>
+<TRANSFER xmlns="http://www.interlis.ch/INTERLIS2.3">
+  <HEADERSECTION SENDER="ili2ogc-pygeoapi-demo" VERSION="2.3">
+    <MODELS>
+      <MODEL NAME="StandardSymbology" VERSION="2016-01-21" URI="http://www.interlis.ch/models" />
+    </MODELS>
+    <COMMENT>PlanningMeasure surface, line and point signs of Sachplan Übertragungsleitungen, sourced from the real SLDs</COMMENT>
+  </HEADERSECTION>
 
-  <ili:datasection>
-    <StandardSigns ili:bid="Signs00000002">
+  <DATASECTION>
+    <StandardSymbology.StandardSigns BID="Signs00000002">
 
-      <Color ili:tid="1">
+      <StandardSymbology.StandardSigns.Color TID="1">
         <Name>suel_festsetzung_red</Name>
         <L>47.3</L>
         <C>90.3</C>
         <H>35.67</H>
         <T>1.0</T>
-      </Color>
+      </StandardSymbology.StandardSigns.Color>
 
-      <Color ili:tid="2">
+      <StandardSymbology.StandardSigns.Color TID="2">
         <Name>suel_zwischenergebnis_orange</Name>
         <L>64.3</L>
         <C>74.1</C>
         <H>59.52</H>
         <T>1.0</T>
-      </Color>
+      </StandardSymbology.StandardSigns.Color>
 
-      <PolylineAttrs ili:tid="10">
+      <StandardSymbology.StandardSigns.PolylineAttrs TID="10">
         <Width>4.0</Width>
         <Join>round</Join>
         <Caps>round</Caps>
-      </PolylineAttrs>
+      </StandardSymbology.StandardSigns.PolylineAttrs>
 
-      <LineStyle_Dashed ili:tid="20">
+      <StandardSymbology.StandardSigns.LineStyle_Dashed TID="20">
         <Name>DashLong_Red</Name>
-        <Color ili:ref="1"></Color>
-        <LineAttrs ili:ref="10"></LineAttrs>
+        <Color REF="1" />
+        <LineAttrs REF="10" />
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>13</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>6</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
-      </LineStyle_Dashed>
+      </StandardSymbology.StandardSigns.LineStyle_Dashed>
 
-      <LineStyle_Dashed ili:tid="21">
+      <StandardSymbology.StandardSigns.LineStyle_Dashed TID="21">
         <Name>DashLong_Orange</Name>
-        <Color ili:ref="2"></Color>
-        <LineAttrs ili:ref="10"></LineAttrs>
+        <Color REF="2" />
+        <LineAttrs REF="10" />
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>13</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>6</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
-      </LineStyle_Dashed>
+      </StandardSymbology.StandardSigns.LineStyle_Dashed>
 
-      <LineStyle_Dashed ili:tid="22">
+      <StandardSymbology.StandardSigns.LineStyle_Dashed TID="22">
         <Name>DashShort_Red</Name>
-        <Color ili:ref="1"></Color>
-        <LineAttrs ili:ref="10"></LineAttrs>
+        <Color REF="1" />
+        <LineAttrs REF="10" />
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>6</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
         <Dashes>
-          <DashRec>
+          <StandardSymbology.StandardSigns.DashRec>
             <DLength>6</DLength>
-          </DashRec>
+          </StandardSymbology.StandardSigns.DashRec>
         </Dashes>
-      </LineStyle_Dashed>
+      </StandardSymbology.StandardSigns.LineStyle_Dashed>
 
-      <PolylineSign ili:tid="30">
-        <ili:Name>BorderCorridorFestsetzung</ili:Name>
-        <Style ili:ref="20">
-          <PolylineSignLineStyleAssoc>
+      <StandardSymbology.StandardSigns.PolylineSign TID="30">
+        <Name>BorderCorridorFestsetzung</Name>
+        <Style REF="20">
+          <StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
             <Offset>0.0</Offset>
-          </PolylineSignLineStyleAssoc>
+          </StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
         </Style>
-      </PolylineSign>
+      </StandardSymbology.StandardSigns.PolylineSign>
 
-      <PolylineSign ili:tid="31">
-        <ili:Name>BorderKorridorZwischenergebnis</ili:Name>
-        <Style ili:ref="21">
-          <PolylineSignLineStyleAssoc>
+      <StandardSymbology.StandardSigns.PolylineSign TID="31">
+        <Name>BorderKorridorZwischenergebnis</Name>
+        <Style REF="21">
+          <StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
             <Offset>0.0</Offset>
-          </PolylineSignLineStyleAssoc>
+          </StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
         </Style>
-      </PolylineSign>
+      </StandardSymbology.StandardSigns.PolylineSign>
 
-      <PolylineSign ili:tid="32">
-        <ili:Name>BorderGebietFestsetzung</ili:Name>
-        <Style ili:ref="22">
-          <PolylineSignLineStyleAssoc>
+      <StandardSymbology.StandardSigns.PolylineSign TID="32">
+        <Name>BorderGebietFestsetzung</Name>
+        <Style REF="22">
+          <StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
             <Offset>0.0</Offset>
-          </PolylineSignLineStyleAssoc>
+          </StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
         </Style>
-      </PolylineSign>
+      </StandardSymbology.StandardSigns.PolylineSign>
 
-      <SurfaceSign ili:tid="40">
-        <ili:Name>CorridorFestsetzung</ili:Name>
-        <Border ili:ref="30"></Border>
-      </SurfaceSign>
+      <StandardSymbology.StandardSigns.SurfaceSign TID="40">
+        <Name>CorridorFestsetzung</Name>
+        <Border REF="30" />
+      </StandardSymbology.StandardSigns.SurfaceSign>
 
-      <SurfaceSign ili:tid="41">
-        <ili:Name>KorridorZwischenergebnis</ili:Name>
-        <Border ili:ref="31"></Border>
-      </SurfaceSign>
+      <StandardSymbology.StandardSigns.SurfaceSign TID="41">
+        <Name>KorridorZwischenergebnis</Name>
+        <Border REF="31" />
+      </StandardSymbology.StandardSigns.SurfaceSign>
 
-      <SurfaceSign ili:tid="42">
-        <ili:Name>GebietFestsetzung</ili:Name>
-        <Border ili:ref="32"></Border>
-      </SurfaceSign>
+      <StandardSymbology.StandardSigns.SurfaceSign TID="42">
+        <Name>GebietFestsetzung</Name>
+        <Border REF="32" />
+      </StandardSymbology.StandardSigns.SurfaceSign>
 
       <!-- Lines (suel_sp_uebertragungsleitungen_planningmeasure_line.sld, mt4): a #0066cc
            line of width 4, round joins and caps. -->
-      <Color ili:tid="4"><!-- #0066cc -->
+      <StandardSymbology.StandardSigns.Color TID="4"><!-- #0066cc -->
         <Name>suel_leitung_blue</Name>
         <L>44.0344</L>
         <C>61.4536</C>
         <H>284.3964</H>
         <T>1.0</T>
-      </Color>
-      <LineStyle_Solid ili:tid="23">
+      </StandardSymbology.StandardSigns.Color>
+      <StandardSymbology.StandardSigns.LineStyle_Solid TID="23">
         <Name>Solid_Blue</Name>
-        <Color ili:ref="4"></Color>
-        <LineAttrs ili:ref="10"></LineAttrs>
-      </LineStyle_Solid>
-      <PolylineSign ili:tid="33">
-        <ili:Name>LeitungAufhebung</ili:Name>
-        <Style ili:ref="23">
-          <PolylineSignLineStyleAssoc>
+        <Color REF="4" />
+        <LineAttrs REF="10" />
+      </StandardSymbology.StandardSigns.LineStyle_Solid>
+      <StandardSymbology.StandardSigns.PolylineSign TID="33">
+        <Name>LeitungAufhebung</Name>
+        <Style REF="23">
+          <StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
             <Offset>0.0</Offset>
-          </PolylineSignLineStyleAssoc>
+          </StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
         </Style>
-      </PolylineSign>
-    </StandardSigns>
-  </ili:datasection>
-</ili:transfer>
+      </StandardSymbology.StandardSigns.PolylineSign>
+    </StandardSymbology.StandardSigns>
+  </DATASECTION>
+</TRANSFER>

@@ -1,4 +1,4 @@
-INTERLIS 2.4;
+INTERLIS 2.3;
 
 !! Flaeche_Graphics reproduces geodienste.ch's windenergie_flaechen SLD.
 !! Its "Richtplaninhalt" rule carries no filter in that export; it is

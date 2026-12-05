@@ -6,43 +6,40 @@
      (none was found for any of these datasets): reverse-engineered by
      sampling the legend swatch pixels of each dataset's own live WMS. -->
 
-<ili:transfer xmlns:ili="http://www.interlis.ch/xtf/2.4/INTERLIS"
-  xmlns="http://www.interlis.ch/xtf/2.4/StandardSymbology"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
-  <ili:headersection>
-    <ili:models>
-      <ili:model>MainRoads_Symbology</ili:model>
-    </ili:models>
-    <ili:sender>ili2ogc-pygeoapi-demo</ili:sender>
-    <ili:comment>Line color for mainroads, sourced from the dataset's own real WMS legend</ili:comment>
-  </ili:headersection>
+<TRANSFER xmlns="http://www.interlis.ch/INTERLIS2.3">
+  <HEADERSECTION SENDER="ili2ogc-pygeoapi-demo" VERSION="2.3">
+    <MODELS>
+      <MODEL NAME="StandardSymbology" VERSION="2016-01-21" URI="http://www.interlis.ch/models" />
+    </MODELS>
+    <COMMENT>Line color for mainroads, sourced from the dataset's own real WMS legend</COMMENT>
+  </HEADERSECTION>
 
-  <ili:datasection>
-    <StandardSigns ili:bid="Signs00000001">
+  <DATASECTION>
+    <StandardSymbology.StandardSigns BID="Signs00000001">
       <!-- geo.admin.ch WMS (wms.geo.admin.ch), layer
            ch.astra.hauptstrassennetz, legend image: #A2680C. -->
-      <Color ili:tid="2">
+      <StandardSymbology.StandardSigns.Color TID="2">
         <Name>astra_hauptstrassennetz_brown</Name>
         <L>49.0</L>
         <C>56.3</C>
         <H>72.72</H>
         <T>1.0</T>
-      </Color>
+      </StandardSymbology.StandardSigns.Color>
 
-      <LineStyle_Solid ili:tid="42">
+      <StandardSymbology.StandardSigns.LineStyle_Solid TID="42">
         <Name>RoadsBrown_Solid</Name>
-        <Color ili:ref="2"></Color>
-      </LineStyle_Solid>
+        <Color REF="2" />
+      </StandardSymbology.StandardSigns.LineStyle_Solid>
 
-      <PolylineSign ili:tid="102">
-        <ili:Name>RoadsBrown</ili:Name>
-        <Style ili:ref="42">
-          <PolylineSignLineStyleAssoc>
+      <StandardSymbology.StandardSigns.PolylineSign TID="102">
+        <Name>RoadsBrown</Name>
+        <Style REF="42">
+          <StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
             <Offset>0.0</Offset>
-          </PolylineSignLineStyleAssoc>
+          </StandardSymbology.StandardSigns.PolylineSignLineStyleAssoc>
         </Style>
-      </PolylineSign>
+      </StandardSymbology.StandardSigns.PolylineSign>
 
-    </StandardSigns>
-  </ili:datasection>
-</ili:transfer>
+    </StandardSymbology.StandardSigns>
+  </DATASECTION>
+</TRANSFER>

@@ -1,4 +1,4 @@
-INTERLIS 2.4;
+INTERLIS 2.3;
 
 !! Cartographic signature for the "Sachplan Uebertragungsleitungen" (SUEL,
 !! Geobasisdatensatz 94.1) PlanningMeasure surfaces and lines, after the
@@ -15,7 +15,7 @@ INTERLIS 2.4;
 !! definition shared by all sectoral plans shows PlanningMeasure objects only from that scale
 !! on (the scale ranges section of the sectoral plans presentation model).
 
-MODEL Uebertragungsleitungen_Symbology (en)
+CONTRACTED MODEL Uebertragungsleitungen_Symbology (en)
   AT "mailto:test@example.org"
   VERSION "2026-10-06" =
 
@@ -23,7 +23,8 @@ MODEL Uebertragungsleitungen_Symbology (en)
   IMPORTS Uebertragungsleitungen_Views;
 
   !! Display scale denominator, provided by the drawing system at run time
-  !! (reference manual 3.11 and 3.16): the rules below compare it in their WHERE.
+  !! (reference manual 2.3, 2.11 and 2.16): the rules below compare it in their WHERE.
+  !! INTERLIS 2.3 allows run-time parameters only in a CONTRACTED model (2.11).
   PARAMETER
     ScaleDenominator : 1 .. 1000000000;
 

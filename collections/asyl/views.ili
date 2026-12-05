@@ -9,6 +9,7 @@ MODEL Asyl_Views (en)
   AT "mailto:test@example.org"
   VERSION "2026-10-07" =
 
+  IMPORTS BaseModel_SectoralPlans_LV95_V1_4;
   IMPORTS SectoralPlanForAsylum_LV95_V1_4;
 
   VIEW TOPIC Views EXTENDS SectoralPlanForAsylum_LV95_V1_4.SectoralPlanForAsylum_WithLatestModification =
